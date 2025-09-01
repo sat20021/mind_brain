@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+mistralai==0.0.12
+pydub==0.25.1
+python-dotenv==1.0.0
+pydantic==1.10.13
+aiofiles==23.2.1
+gtts==2.4.0
+# Basic dependencies for testing
+numpy==1.26.2

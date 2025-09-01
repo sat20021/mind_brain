@@ -1,0 +1,143 @@
+[
+  {
+    "meeting_id": "meeting_3fbf3863",
+    "date": "2025-08-31T22:14:09.139257",
+    "participants": [
+      "Sarah (Technical Documentation Lead)",
+      "Mike (Bias Testing Lead)",
+      "Project Lead (implied; not explicitly named)",
+      "Technical Committee (external stakeholders; approval authority)"
+    ],
+    "tags": [
+      "auto-generated"
+    ],
+    "transcription": "\n    Hello team, welcome to our weekly project meeting. \n    Today we discussed the AI model development timeline and need to ensure we follow proper guidelines.\n    Sarah will handle the technical documentation, Mike will work on bias testing, and we need to get approval from the technical committee.\n    Deadline is set for next Friday.\n    ",
+    "summary": "The team conducted a weekly project meeting to align on the **AI model development timeline**, assigning roles for **technical documentation (Sarah)** and **bias testing (Mike)**. Approval from the **technical committee** was flagged as a critical next step, with a **deadline of next Friday** for deliverables. The discussion emphasized compliance with **AI Development Policy** guidelines, including mandatory bias testing and documentation.",
+    "key_points": [
+      "AI model development timeline was reviewed, with a **hard deadline of next Friday** for key deliverables.",
+      "Approval from the **technical committee** is required before proceeding (per **AI Development Policy**).",
+      "Roles were assigned: **Sarah (technical documentation)**, **Mike (bias testing)**.",
+      "Compliance with **bias testing, accuracy validation, and documentation** (as outlined in Document 1) was reiterated as non-negotiable."
+    ],
+    "action_items": [
+      {
+        "task": "Draft and finalize technical documentation for the AI model, ensuring alignment with **AI Development Policy** (Document 1).",
+        "assignee": "Sarah",
+        "priority": "High",
+        "due_date": "Next Friday",
+        "reference": "Document 1: Sections 3.1 (Documentation Standards), 4.2 (Compliance Checklist)"
+      },
+      {
+        "task": "Conduct bias testing for the AI model using approved tools/methods (refer to **Document 1: Section 5.3**). Compile results for technical committee review.",
+        "assignee": "Mike",
+        "priority": "High",
+        "due_date": "Next Friday",
+        "reference": "Document 1: Section 5 (Bias and Accuracy Testing Protocols)"
+      },
+      {
+        "task": "Submit formal request for **technical committee approval**, including: (1) Project overview, (2) Bias testing results (Mike), (3) Technical documentation (Sarah).",
+        "assignee": "Project Lead (unassigned; recommend clarifying in follow-up)",
+        "priority": "High",
+        "due_date": "Next Friday (submission), TBC for approval timeline",
+        "reference": "Document 1: Section 2.4 (Approval Workflow)"
+      },
+      {
+        "task": "Schedule a **short follow-up sync** before Friday to review documentation and testing progress, and address blockers for committee submission.",
+        "assignee": "Project Lead",
+        "priority": "Medium",
+        "due_date": "Before Friday (e.g., Wednesday)",
+        "reference": "N/A"
+      }
+    ],
+    "keywords": [
+      "hello",
+      "team",
+      "welcome",
+      "our",
+      "weekly",
+      "project",
+      "meeting",
+      "today",
+      "discussed",
+      "model"
+    ]
+  },
+  {
+    "meeting_id": "meeting_7d1c16dd",
+    "date": "2025-08-31T22:15:25.999709",
+    "participants": [
+      "Project Lead (speaker; name unspecified)",
+      "Sarah (Technical Documentation Lead)",
+      "Mike (Bias Testing Lead)",
+      "*Note: Marketing team and technical committee referenced but not present.*"
+    ],
+    "tags": [
+      "auto-generated"
+    ],
+    "transcription": "\n    Good morning team, welcome to our quarterly project review meeting.\n    \n    Let me start by saying we need to improve our meeting documentation process. \n    I noticed that our last three meetings didn't have proper action items assigned.\n    \n    Now, regarding the AI model development project - we're behind schedule by two weeks. \n    Sarah, can you provide an update on the technical documentation? \n    We need to ensure it meets our architecture team's requirements.\n    \n    Mike, I want you to schedule a risk assessment meeting for next week. \n    This project is over our $50k threshold, so it's mandatory.\n    \n    Also, we need to establish a stakeholder communication plan. \n    The marketing team has been asking for updates but we haven't been consistent.\n    \n    Let's set up weekly status reports starting next Monday. \n    Everyone should prepare their updates by Friday.\n    \n    Any questions? Great, let's wrap up. Remember to document action items with deadlines.\n    ",
+    "summary": "The quarterly project review meeting highlighted gaps in meeting documentation and addressed delays in the **AI model development project**, now two weeks behind schedule. Key action items were assigned to improve stakeholder communication, technical documentation, and risk assessment, with a new weekly status reporting process established. Compliance with the **AI Development Policy** (bias testing, technical committee approval, and documentation) was re-emphasized as critical.",
+    "key_points": [
+      "The team is **two weeks behind schedule** on the AI model development project, with technical documentation and stakeholder communication identified as bottlenecks.",
+      "Meeting documentation has been inconsistent, with **action items missing from the last three meetings**. A new process for documenting tasks with deadlines was mandated.",
+      "The project exceeds the **$50k risk threshold**, requiring a formal **risk assessment meeting** (aligned with **AI Development Policy** guidelines).",
+      "The **marketing team’s requests for updates** have not been addressed consistently, prompting the creation of a **stakeholder communication plan** and **weekly status reports** starting next Monday.",
+      "Approval from the **technical committee** remains a pending critical step (carried over from **Meeting 1, 2025-08-31**), with compliance to **bias testing (Mike)** and **documentation (Sarah)** still required."
+    ],
+    "action_items": [
+      {
+        "task": "Update and finalize **technical documentation** to meet the architecture team’s requirements (per **AI Development Policy**).",
+        "assignee": "Sarah",
+        "priority": "High",
+        "due_date": "Not specified (ASAP; originally due **next Friday** per Meeting 1). *Clarification needed.*"
+      },
+      {
+        "task": "Schedule and lead a **risk assessment meeting** for the AI model project (mandatory for projects over $50k).",
+        "assignee": "Mike",
+        "priority": "High",
+        "due_date": "Next week (exact date TBD)."
+      },
+      {
+        "task": "Develop a **stakeholder communication plan** to address inconsistent updates to the marketing team (and other stakeholders).",
+        "assignee": "Project Lead (unassigned; team collaboration likely required)",
+        "priority": "High",
+        "due_date": "Not specified. *Suggest: Align with weekly status reports.*"
+      },
+      {
+        "task": "Implement **weekly status reports** starting next Monday. All team members must submit updates by **Friday EOD**.",
+        "assignee": "All team members",
+        "priority": "High",
+        "due_date": "First report due **next Monday**; recurring weekly."
+      },
+      {
+        "task": "Ensure **all future meetings include documented action items with clear deadlines and assignees** (to address past gaps).",
+        "assignee": "Project Lead (or designated note-taker)",
+        "priority": "Medium",
+        "due_date": "Immediate (starting with this meeting’s notes)."
+      },
+      {
+        "task": "Follow up with the **technical committee** to confirm approval timeline for the AI model (pending since **Meeting 1, 2025-08-31**).",
+        "assignee": "Project Lead",
+        "priority": "High",
+        "due_date": "ASAP. *Suggest: Align with risk assessment meeting.*"
+      },
+      {
+        "task": "Conduct **bias testing** for the AI model (per **AI Development Policy**).",
+        "assignee": "Mike",
+        "priority": "High",
+        "due_date": "Not specified (originally tied to **next Friday** in Meeting 1). *Clarification needed.*"
+      }
+    ],
+    "keywords": [
+      "good",
+      "morning",
+      "team",
+      "welcome",
+      "our",
+      "quarterly",
+      "project",
+      "review",
+      "meeting",
+      "let"
+    ]
+  }
+]

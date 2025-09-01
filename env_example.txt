@@ -1,0 +1,9 @@
+# Mistral AI API Key
+MISTRAL_API_KEY=your_mistral_api_key_here
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+
+# CORS Configuration
+ALLOWED_ORIGINS=http://localhost:3000,http://localhost:8080

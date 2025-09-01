@@ -1,0 +1,122 @@
+[
+  {
+    "doc_id": "doc_0016946c",
+    "title": "Project Guidelines",
+    "doc_type": "guideline",
+    "tags": [
+      "project",
+      "guidelines",
+      "meetings"
+    ],
+    "content": "All team meetings should follow the standard agenda format. Action items must be assigned with clear deadlines. Project updates should be shared weekly.",
+    "date_added": "2025-08-31T22:13:48.752541",
+    "keywords": [
+      "all",
+      "team",
+      "meetings",
+      "follow",
+      "standard",
+      "agenda",
+      "format",
+      "action",
+      "items",
+      "must"
+    ]
+  },
+  {
+    "doc_id": "doc_be866a8d",
+    "title": "AI Development Policy",
+    "doc_type": "policy",
+    "tags": [
+      "ai",
+      "development",
+      "policy"
+    ],
+    "content": "AI model development requires approval from the technical committee. All models must be tested for bias and accuracy. Documentation is mandatory for all AI projects.",
+    "date_added": "2025-08-31T22:13:50.830545",
+    "keywords": [
+      "model",
+      "development",
+      "requires",
+      "approval",
+      "from",
+      "technical",
+      "committee",
+      "all",
+      "models",
+      "must"
+    ]
+  },
+  {
+    "doc_id": "doc_6d7d0b25",
+    "title": "Company Meeting Guidelines",
+    "doc_type": "guideline",
+    "tags": [
+      "meetings",
+      "guidelines",
+      "process"
+    ],
+    "content": "All meetings must have a clear agenda distributed 24 hours in advance. Action items must be assigned with specific deadlines and responsible parties. Meeting minutes should be documented and shared within 48 hours. Follow-up meetings should be scheduled for complex projects.",
+    "date_added": "2025-08-31T22:15:07.405352",
+    "keywords": [
+      "all",
+      "meetings",
+      "must",
+      "clear",
+      "agenda",
+      "distributed",
+      "hours",
+      "advance",
+      "action",
+      "items"
+    ]
+  },
+  {
+    "doc_id": "doc_4606ae3d",
+    "title": "Project Management Standards",
+    "doc_type": "policy",
+    "tags": [
+      "project",
+      "management",
+      "standards"
+    ],
+    "content": "All projects must follow the standard project lifecycle: Planning, Execution, Monitoring, and Closure. Risk assessments are mandatory for projects over $50k. Weekly status reports are required for all active projects. Stakeholder communication plans must be established at project kickoff.",
+    "date_added": "2025-08-31T22:15:09.437662",
+    "keywords": [
+      "all",
+      "projects",
+      "must",
+      "follow",
+      "standard",
+      "project",
+      "lifecycle",
+      "planning",
+      "execution",
+      "monitoring"
+    ]
+  },
+  {
+    "doc_id": "doc_2623e76f",
+    "title": "Technical Documentation Requirements",
+    "doc_type": "requirement",
+    "tags": [
+      "technical",
+      "documentation",
+      "standards"
+    ],
+    "content": "All technical decisions must be documented with rationale and alternatives considered. Code reviews are mandatory for all production code. Technical specifications must be approved by the architecture team. Documentation must be kept up-to-date with code changes.",
+    "date_added": "2025-08-31T22:15:11.468345",
+    "keywords": [
+      "all",
+      "technical",
+      "decisions",
+      "must",
+      "documented",
+      "rationale",
+      "alternatives",
+      "considered",
+      "code",
+      "reviews"
+    ]
+  }
+]
